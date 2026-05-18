@@ -4,8 +4,8 @@ Connect Claude Code to [Flingoos](https://flingoos.com) — a context platform f
 
 ## What's included
 
-- **Flingoos MCP servers** — access workflows, knowledge bases, and integrations directly from Claude Code
-- **Flingoos skill** — list, search, get, modify, and generate workflows and knowledge
+- **Flingoos MCP server** — a single unified server that exposes workflows, knowledge bases, and business integrations (Priority ERP, Shopify, Salesforce, TASE) directly from Claude Code
+- **Flingoos skill** — list, search, get, modify, and generate workflows and knowledge; query and act on connected integrations
 - **Record skill** — start a workflow recording session from Claude Code with `/record`
 
 ## Installation
