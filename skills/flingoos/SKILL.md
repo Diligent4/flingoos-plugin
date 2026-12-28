@@ -54,8 +54,12 @@ When the Diligent4 MCP server is connected, these tools are available. Integrati
 | `context-modify` | Modify context using natural language (edit steps, add/delete steps or knowledge items). |
 | `context-generate` | Generate new workflow or knowledge base from a text description. |
 | `context-upload-artifact` | Upload a file to a session (base64 content). Creates the file in cloud storage and session metadata. Use for templates, reference docs, scripts, data files. |
-| `context-modify-artifact` | Edit a generated artifact's content (e.g. update a script or n8n workflow). Does not work on uploaded files. |
+| `context-modify-artifact` | Edit a generated artifact's content (e.g. an n8n workflow). Does not work on uploaded files. Not for automation scripts: see below. |
 | `context-delete-artifact` | *(Removed)* Deleting artifacts is only available via the Diligent4 website. |
+
+### Automation scripts
+
+To run, test, change or undo a workflow's automation script, follow the `diligent4-automations` skill.
 
 ### Priority ERP tools
 

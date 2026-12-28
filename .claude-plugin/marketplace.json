@@ -8,8 +8,8 @@
     {
       "name": "flingoos",
       "source": "./",
-      "description": "Diligent4 context platform — workflows, knowledge bases, and recording via MCP.",
-      "version": "1.0.1"
+      "description": "Diligent4 context platform — workflows, knowledge bases, automation scripts, and recording via MCP.",
+      "version": "1.1.0"
     }
   ]
 }
